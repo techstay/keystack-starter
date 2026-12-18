@@ -31,7 +31,7 @@ Open <http://localhost:1313/> (English), <http://localhost:1313/zh/> (Simplified
 .\UpdateTheme.ps1
 
 # Or pin a release tag / commit SHA
-.\UpdateTheme.ps1 v1.0.0
+.\UpdateTheme.ps1 v1.0.1
 ```
 
 Or cross-platform:

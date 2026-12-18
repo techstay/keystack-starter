@@ -2,4 +2,4 @@ module github.com/techstay/keystack-starter
 
 go 1.23.0
 
-require github.com/techstay/hugo-theme-keystack v0.0.0-20261218123720-619eb12ddac1 // indirect
+require github.com/techstay/hugo-theme-keystack v1.0.1 // indirect

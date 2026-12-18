@@ -1,6 +1,6 @@
 # Usage: .\UpdateTheme.ps1 [ref]
 # Example: .\UpdateTheme.ps1         (defaults to latest `main` commit via Go pseudo-version)
-#          .\UpdateTheme.ps1 v1.0.0  (pin a release tag)
+#          .\UpdateTheme.ps1 v1.0.1  (pin a release tag)
 #          .\UpdateTheme.ps1 <sha>   (pin a specific commit)
 param(
   [string]$Version = 'main'

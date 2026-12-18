@@ -31,7 +31,7 @@ hugo server
 .\UpdateTheme.ps1
 
 # 或指定发布标签 / 提交哈希
-.\UpdateTheme.ps1 v1.0.0
+.\UpdateTheme.ps1 v1.0.1
 ```
 
 跨平台命令：
