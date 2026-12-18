@@ -1,0 +1,7 @@
+[build]
+  command = "node --input-type=module -e \"import { execFileSync } from 'node:child_process'; import { join } from 'node:path'; import { pathToFileURL } from 'node:url'; const m = execFileSync('hugo', ['config', 'mounts'], { encoding: 'utf8' }); const mods = JSON.parse('[' + m.slice(m.indexOf('{')).trim().replace(/}\\s*{/g, '},{') + ']'); const t = mods.find(x => x.path.endsWith('/hugo-theme-keystack')); await import(pathToFileURL(join(t.dir, 'scripts/build.mjs')).href);\""
+  publish = "public"
+
+[build.environment]
+  HUGO_VERSION = "0.172.3"
+  NODE_VERSION = "24"

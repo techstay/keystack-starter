@@ -1,0 +1,11 @@
+# Optional per-tag SEO guides used by KeyStack's seo.html partial.
+shortcodes:
+  name: Shortcodes
+  en: Built-in KeyStack shortcodes with RSS-safe fallbacks.
+  zh: KeyStack 内置短代码与 RSS 净化输出示例。
+  ja: KeyStack 組み込みショートコードと RSS 出力の例。
+katex:
+  name: KaTeX
+  en: Fast client-side TeX math rendering with KaTeX.
+  zh: 基于 KaTeX 的轻量级 TeX 数学公式渲染示例。
+  ja: KaTeX による高速な TeX 数式レンダリングの例。
